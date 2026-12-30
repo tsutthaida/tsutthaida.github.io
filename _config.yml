@@ -8,6 +8,7 @@ markdown: kramdown
 permalink: /blog/:year/:month/:day/:title/
 plugins:
   - jekyll-feed
+  - jekyll-sitemap
 defaults:
   - scope:
       path: ""
