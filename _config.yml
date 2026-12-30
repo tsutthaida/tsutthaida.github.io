@@ -1,0 +1,18 @@
+title: Tsutt Notes
+description: PowerShell、AI、道具と手順の記録
+url: "https://tsutthaida.github.io"
+baseurl: ""
+lang: ja
+timezone: Asia/Tokyo
+markdown: kramdown
+permalink: /blog/:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude:
+  - README.md
